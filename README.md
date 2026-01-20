@@ -56,7 +56,7 @@ miniproject1/predictions.csv
 To run predictions **on server**, run:
 ```bash
 cd miniproject1
-./inference.sh --test_path <path of test.csv>
+./inference.sh --test_path <path/to/test.csv/on/server>
 ```
 Likewise, this will store predictions.csv to: 
 ```bash
